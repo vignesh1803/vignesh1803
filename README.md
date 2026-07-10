@@ -123,6 +123,29 @@ A real-time women's safety Android application paired with a custom IoT device, 
 
 </details>
 
+<details>
+<summary><b>🟣 Task Manager — 3-Tier Full Stack Application</b></summary>
+<br/>
+
+A clean, layered CRUD application demonstrating end-to-end 3-tier architecture — presentation, application, and data layers — designed to map directly onto an AWS deployment (S3/CloudFront, ALB + EC2 Auto Scaling, RDS).
+
+| Category | Details |
+|---|---|
+| **Stack** | Spring Boot (Java), REST API, MySQL, HTML/CSS/JavaScript |
+| **Scale** | Layered backend: Controller - Service - Repository, with global exception handling and input validation |
+| **Performance** | Stateless REST API designed to run behind an Application Load Balancer with horizontal Auto Scaling |
+| **Security** | Environment-variable-based credential handling, CORS configuration, and AWS security group boundaries by tier |
+| **Impact** | Full CRUD task management with status filtering, built as a reference implementation of 3-tier architecture |
+| **Repository** | [github.com/vignesh1803/task-manager-3tier-aws](https://github.com/vignesh1803/task-manager-3tier-aws) |
+| **Live Demo** | [Frontend](http://taskmanager-frontend-vignesh.s3-website.ap-south-1.amazonaws.com) · [API](http://taskmanager-alb-1457745480.ap-south-1.elb.amazonaws.com/api/tasks) |
+
+**Highlights:**
+- Designed a framework-accurate 3-tier separation: HTML/JS frontend, Spring Boot API, MySQL database
+- Deployed live on AWS: custom VPC across 2 Availability Zones with 6 subnets (public, private-app, private-db), 3-tier security group chain, RDS MySQL, 2 EC2 instances behind an Application Load Balancer, S3-hosted frontend
+- Built with production practices in mind — layered exception handling, request validation, externalized configuration, and origin-restricted CORS
+
+</details>
+
 <br/>
 
 ## ⟡ Experience
