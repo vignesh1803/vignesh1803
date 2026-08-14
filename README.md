@@ -26,6 +26,10 @@
 </div>
 
 <br/>
+## 🌐 Portfolio
+
+Check out my work and projects here:
+**[vignesh-konda-portfolio.lovable.app](https://vignesh-konda-portfolio.lovable.app)**
 
 ## ⟡ About
 
